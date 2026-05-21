@@ -33,6 +33,15 @@
     .links { margin-top: 40px; display: flex; gap: 24px; }
     .links a { font-size: 14px; color: #8B6914; text-decoration: none; font-weight: 500; }
     footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #E0E0E0; font-size: 13px; color: #999; text-align: center; }
+    .more-apps { margin-top: 48px; background: #F2F2F0; border-radius: 16px; padding: 24px; }
+    .more-apps h2 { margin: 0 0 16px; }
+    .app-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .app-link { display: flex; align-items: center; justify-content: space-between; background: #fff; border-radius: 10px; padding: 14px 16px; text-decoration: none; color: inherit; box-shadow: 0 1px 3px rgba(0,0,0,0.07); transition: box-shadow 0.15s; }
+    .app-link:hover { box-shadow: 0 2px 8px rgba(0,0,0,0.12); }
+    .app-info { display: flex; flex-direction: column; gap: 2px; }
+    .app-info strong { font-size: 15px; }
+    .app-info span { font-size: 13px; color: #666; }
+    .app-price { font-size: 13px; font-weight: 600; color: #8B6914; white-space: nowrap; margin-left: 12px; }
   </style>
   <script type="application/ld+json">
   {
@@ -94,6 +103,57 @@
     <div class="links">
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy Policy</a>
+    </div>
+
+    <div class="more-apps">
+      <h2>More Apps by Donnie</h2>
+      <ul class="app-list">
+        <li>
+          <a href="https://apps.apple.com/app/id6768997826" class="app-link">
+            <div class="app-info">
+              <strong>Coffee Ratio</strong>
+              <span>Coffee brew ratio calculator</span>
+            </div>
+            <span class="app-price">Free</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://apps.apple.com/app/id6769944324" class="app-link">
+            <div class="app-info">
+              <strong>Bake Ratio</strong>
+              <span>Baking ratio converter</span>
+            </div>
+            <span class="app-price">Free</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://apps.apple.com/app/id6770065683" class="app-link">
+            <div class="app-info">
+              <strong>Bean Note</strong>
+              <span>Coffee tasting journal</span>
+            </div>
+            <span class="app-price">$2.99</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://apps.apple.com/app/id6770239656" class="app-link">
+            <div class="app-info">
+              <strong>Kanji Compare</strong>
+              <span>Chinese-Japanese kanji dictionary</span>
+            </div>
+            <span class="app-price">Free</span>
+          </a>
+        </li>
+        <li>
+          <a href="https://apps.apple.com/app/id6771278486" class="app-link">
+            <div class="app-info">
+              <strong>Vino Note</strong>
+              <span>Wine tasting journal</span>
+            </div>
+            <span class="app-price">$3.99</span>
+          </a>
+        </li>
+      </ul>
     </div>
 
     <footer>Pace Ratio &copy; 2026 Donnie</footer>
